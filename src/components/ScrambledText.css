@@ -1,0 +1,18 @@
+.text-block{
+  margin: 5vh auto;                     /* was 7vw – centres nicely */
+  padding: 0 4vw;
+  max-width: min(90ch, 80vw);           /* wider paragraph, scales with screen */
+  font-family: monospace;
+  font-size: clamp(14px,4vw,32px);
+  color:#fff;
+}
+
+.word{                                    /* wrapper injected by SplitText */
+  display:inline-block;
+  white-space:nowrap;                    /* keeps letters of a word together */
+}
+
+.char{
+  display:inline-block;
+  will-change:transform;
+}
